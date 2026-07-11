@@ -6,11 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=26&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Siva+Balan+%F0%9F%91%8B;B.Tech+IT+Student;MERN+Stack+Developer;Data+Science+%26+ML+Enthusiast;Always+Learning+%2C+Always+Building" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SivabalanManogar&label=Profile%20Views&color=6366f1&style=for-the-badge" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/SivabalanManogar?label=Followers&style=for-the-badge&color=06b6d4" alt="followers" />
-</p>
-
 <br/>
 
 ## 🚀 About Me
@@ -61,6 +56,7 @@ fun_fact: I turn coffee into code ☕ -> 💻
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 
 </td>
 </tr>
